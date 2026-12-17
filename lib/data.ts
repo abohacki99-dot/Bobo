@@ -11,4 +11,3 @@ export const stages: Record<string, Subject[]> = {
   "2": [],
   "3": [],
   "4": [],
-}gooo
