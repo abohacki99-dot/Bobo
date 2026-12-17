@@ -1,9 +1,14 @@
+import Link from "next/link";
+
 export default function Home() {
   return (
-    <div style={{ padding: '2rem', fontFamily: 'sans-serif' }}>
-      <h1>موقع المحاضرات الجامعية</h1>
-      <p>أهلاً بكم في منصة تحميل المحاضرات.</p>
-    </div>
+    <main style={{ padding: 24, maxWidth: 600, margin: "0 auto" }} dir="rtl">
+      <h1>محاضرات الهندسة الميكانيكية</h1>
+      {["1", "2", "3", "4"].map((n) => (
+        <p key={n}>
+          <Link href={`/stage/${n}`}>المرحلة {n}</Link>
+        </p>
+      ))}
+    </main>
   );
 }
-
